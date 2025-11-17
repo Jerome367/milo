@@ -1,0 +1,20 @@
+# CLEANUP NOTE
+
+The following file can be **DELETED** from your project:
+
+- `Assets/UnitFollower.cs` ❌
+
+**Why?** The `UnitFollower` class has been **merged into `UnitPlacement.cs`** for simplicity.
+
+**Files to keep:**
+- ✅ `Assets/UnitPlacement.cs` — Now contains the full placement logic
+- ✅ `Assets/UnitPlacementManager.cs` — Manages placement
+- ✅ `Assets/InventoryUI.cs` — Handles inventory clicks
+
+**Setup remains the same:**
+1. Create prefab with SpriteRenderer + **UnitPlacement** script (previously UnitFollower)
+2. Create GameObject with **UnitPlacementManager** script
+3. Assign prefab to manager
+4. Test!
+
+All functionality is identical, just cleaner structure now.
